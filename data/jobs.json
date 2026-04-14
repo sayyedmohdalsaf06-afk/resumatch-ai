@@ -1,0 +1,62 @@
+[
+    {
+        "title": "Frontend Developer",
+        "skills": ["JavaScript", "React", "HTML", "CSS", "TypeScript"],
+        "experience_level": "Mid",
+        "description": "Looking for a frontend developer with strong React skills."
+    },
+    {
+        "title": "Backend Python Developer",
+        "skills": ["Python", "Django", "PostgreSQL", "Docker", "REST API"],
+        "experience_level": "Junior",
+        "description": "Backend developer to build scalable APIs using Python."
+    },
+    {
+        "title": "Data Scientist",
+        "skills": ["Python", "Pandas", "Machine Learning", "SQL", "TensorFlow"],
+        "experience_level": "Senior",
+        "description": "Data scientist to build predictive models."
+    },
+    {
+        "title": "DevOps Engineer",
+        "skills": ["Docker", "Kubernetes", "AWS", "CI/CD", "Linux"],
+        "experience_level": "Mid",
+        "description": "Maintain and scale our cloud infrastructure."
+    },
+    {
+        "title": "Full Stack Developer",
+        "skills": ["JavaScript", "React", "Node.js", "MongoDB", "Express"],
+        "experience_level": "Mid",
+        "description": "End-to-end web application development."
+    },
+    {
+        "title": "Machine Learning Engineer",
+        "skills": ["Python", "PyTorch", "AWS", "Docker", "Machine Learning"],
+        "experience_level": "Senior",
+        "description": "Deploy and optimize ML models in production."
+    },
+    {
+        "title": "Cloud Architect",
+        "skills": ["AWS", "Azure", "Kubernetes", "Terraform", "Linux"],
+        "experience_level": "Senior",
+        "description": "Design secure and scalable cloud architectures."
+    },
+    {
+        "title": "iOS Developer",
+        "skills": ["Swift", "iOS", "Xcode", "REST API", "Git"],
+        "experience_level": "Junior",
+        "description": "Develop native iOS applications."
+    },
+    {
+        "title": "Android Developer",
+        "skills": ["Kotlin", "Android", "Java", "REST API", "Git"],
+        "experience_level": "Mid",
+        "description": "Develop native Android applications."
+    },
+    {
+        "title": "UI/UX Designer",
+        "skills": ["Figma", "Adobe XD", "CSS", "HTML", "Design Systems"],
+        "experience_level": "Mid",
+        "description": "Design intuitive user interfaces and experiences."
+    }
+]

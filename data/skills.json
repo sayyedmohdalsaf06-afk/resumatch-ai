@@ -1,0 +1,5 @@
+{
+    "programming": ["Python", "JavaScript", "TypeScript", "Java", "C++", "Swift", "Kotlin", "Go", "Ruby", "PHP"],
+    "tools": ["Docker", "Git", "Kubernetes", "AWS", "Azure", "GCP", "Terraform", "Linux", "Jenkins", "Figma"],
+    "frameworks": ["React", "Django", "Node.js", "Express", "MongoDB", "PostgreSQL", "SQL", "Pandas", "TensorFlow", "PyTorch", "HTML", "CSS"]
+}
